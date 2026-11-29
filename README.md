@@ -14,8 +14,8 @@ Desarrollo sistemas completos con roles, permisos, inventario y reportes, y admi
 |---|---|---|---|
 | 📱 [**QR_ASISTE**](./qr-asiste) | Control de asistencia escolar mediante códigos QR. | Laravel · Orchid · PHP · MySQL | ✅ En producción |
 | 🔬 [**Préstamos e inventario de laboratorio**](./laboratorio-prestamos) | Gestión de inventario y préstamos con 3 roles y un chatbot en Python. | Laravel · Orchid · JavaScript · Python | 🎓 Proyecto final |
-| 🧩 [**TSCN-SERVER**](./Backend-API-REST) | API REST para gestión de usuarios, autenticación con JWT y carga de imágenes. | Node.js · TypeScript · Express · MySQL · Sequelize | 💻 Proyecto personal |
-| 🛒 [**API REST de ventas e inventario**](https://github.com/jost3/NOMBRE-REPO-API) | API con autenticación por tokens, CRUD de productos, categorías y ventas, y reporte de ventas diarias. | Laravel · Sanctum · MySQL · Postman | 💻 Código disponible |
+| 🧩 [**TSCN-SERVER**](https://github.com/jost3/Backend-API-REST) | API REST para gestión de usuarios, autenticación con JWT y carga de imágenes. | Node.js · TypeScript · Express · MySQL · Sequelize | 💻 Proyecto personal |
+| 🛒 [**API REST de ventas e inventario**](https://github.com/jost3/MJJ-E-Store-system) | API con autenticación por tokens, CRUD de productos, categorías y ventas, y reporte de ventas diarias. | Laravel · Sanctum · MySQL · Postman | 💻 Código disponible |
 | 📚 [**Reserva de libros de biblioteca**](https://github.com/jost3/system_library) | Búsqueda, filtro y reserva de libros, con módulo administrativo. | PHP · HTML · JavaScript · MySQL | 📅 2024 · código disponible |
 
 ---
